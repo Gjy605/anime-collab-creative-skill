@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+venv/
+
+# Output (keep sample, ignore production artifacts)
+output/creative_brief.json
+output/materials/**/*.png
+output/materials/**/*.jpg
+output/materials/prompt_log_*.json
+# Keep sample JSON and materials folder structure
+!output/creative_brief_sample.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API keys (if any accidentally committed)
+*.env
